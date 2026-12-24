@@ -203,7 +203,7 @@ and the 20 scenes with seed 0 (21 minutes). Successes of 20, first computer | se
   the object number taken from the mask in 19 (scene05 has no low-cost object). In 17 scenes the chosen path has the
   same length and cost as before, without pushes; in scenes 06, 14 and 20 the search did not finish in 10 minutes.
   Contacts with low-cost objects still happen through Move, which uses the directional costs.
-- **RRT\*.** Same path as RRT in 100 of 100 pairs (20 scenes, 5 seeds, planning only). `rrt_star.py` lacks the line of
+- **RRT\*.** Same path as RRT in all 97 cases with a path, of 100 (20 scenes, 5 seeds, planning only). `rrt_star.py` lacks the line of
   `rrt.py` that updates the cost of a new node. With it, all 97 paths found are shorter (mean 0.52 m, before 0.89 m);
   the mean score used to select the best path does not change (0.24; better in 34, worse in 61). Execution not tried.
 - **20 s limit.** It is wall-clock time. On the second computer only 5 of 138 executions took longer (3 of IMPACT, 2 of
